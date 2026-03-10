@@ -1,0 +1,32 @@
+
+> linknest-frontend@1.0.0 dev
+> vite --host 127.0.0.1 --port 5173
+
+Re-optimizing dependencies because lockfile has changed
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m1146[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m[32m  ➜[39m[22m[2m  press [22m[1mh + enter[22m[2m to show help[22m
+[2m5:24:21 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/context/AuthContext.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/pages/ProfilePage.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/pages/RedirectHandlerPage.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/pages/DashboardPage.jsx, /src/components/ShortenerCard.jsx[22m
+[2m5:24:21 pm[22m [36m[1m[vite][22m[39m [33mhmr invalidate [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/context/AuthContext.jsx[22m Could not Fast Refresh ("AuthContext" export is incompatible). Learn more at https://github.com/vitejs/vite-plugin-react/tree/main/packages/plugin-react#consistent-components-exports
+[2m5:24:21 pm[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2mC:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/context/AuthContext.jsx[22m
+[2m5:28:27 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Dropdown.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:28:27 pm[22m [33m[1m[vite][22m[39m [33mwarning: [33mThe character ">" is not valid inside a JSX element[33m
+125|                  <li key={item.to}>
+126|                        <Link to={item.to} className="block rounded-lg px-2 py-1.5 text-sm font-bold text-slate-800 transition-colors hover:bg-slate-100">
+127|                          {item.label} <span className="text-slate-500">-></span>
+   |                                                                         ^
+128|                        </Link>
+129|                      </li>
+[39m
+  Plugin: [35mvite:esbuild[39m
+  File: [36mC:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/components/Dropdown.jsx[39m
+[2m5:30:40 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/components/Navbar.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:31:04 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Dropdown.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:31:22 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Dropdown.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:34:29 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/ShortenerCard.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:36:52 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/components/Dropdown.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:37:13 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/components/Navbar.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:37:23 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m
+[2m5:38:38 pm[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/components/Navbar.jsx, /@fs/C:/Users/Asus/Projects/linknest-backend/linknest-frontend/src/index.css[22m

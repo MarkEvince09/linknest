@@ -1,0 +1,89 @@
+INFO:     Will watch for changes in these directories: ['c:\\Users\\Asus\\Projects\\linknest-backend']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [16244] using StatReload
+Redis unavailable; falling back to DB-only mode
+INFO:     Started server process [8444]
+INFO:     Waiting for application startup.
+2026-02-28 17:22:10,201 | INFO | services.scheduler_service | Expired links scheduler started
+INFO:     Application startup complete.
+INFO:     127.0.0.1:58980 - "GET / HTTP/1.1" 200 OK
+2026-02-28 17:22:53,188 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+INFO:     127.0.0.1:58980 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:62333 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62333 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63684 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63684 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52504 - "OPTIONS /shorten HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52504 - "POST /shorten HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:49537 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51980 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53103 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53103 - "GET / HTTP/1.1" 200 OK
+2026-02-28 17:24:34,242 | INFO | main | Short URL created code=LOH46GI user_id=None
+INFO:     127.0.0.1:53107 - "POST /create HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53107 - "POST /shorten HTTP/1.1" 405 Method Not Allowed
+INFO:     127.0.0.1:56572 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56572 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56572 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64430 - "OPTIONS /create HTTP/1.1" 200 OK
+2026-02-28 17:25:02,992 | INFO | main | Short URL created code=ZLK31XQ user_id=None
+INFO:     127.0.0.1:64430 - "POST /create HTTP/1.1" 200 OK
+2026-02-28 17:25:07,535 | INFO | main | Redirect attempt short_code=ZLK31XQ ip=127.0.0.1
+2026-02-28 17:25:07,567 | INFO | main | Redirect success short_code=ZLK31XQ
+INFO:     127.0.0.1:54259 - "GET /ZLK31XQ HTTP/1.1" 307 Temporary Redirect
+INFO:     127.0.0.1:54680 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63900 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56458 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58611 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49908 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55177 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65447 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:60126 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:54568 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:63264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51319 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50958 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61750 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:62021 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61857 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:50530 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51182 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59044 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51150 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51150 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59736 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:59736 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52899 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64589 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53421 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55461 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51725 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:61898 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64892 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:52148 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53455 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:65264 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:55175 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:58216 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:64167 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:53063 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:51271 - "GET / HTTP/1.1" 200 OK
+WARNING:  StatReload detected changes in 'main.py'. Reloading...
+ INFO:     Shutting down

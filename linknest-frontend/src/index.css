@@ -1,0 +1,215 @@
+@import url("https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700;800&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ── Dark mode (default) ─────────────────────────────── */
+:root {
+  --orange: #f97316;
+  --bg-page: #09090b;
+  /* zinc-950 */
+  --bg-card: #18181b;
+  /* zinc-900 */
+  --bg-card-2: #27272a;
+  /* zinc-800 */
+  --text-main: #fafafa;
+  /* zinc-50  */
+  --text-muted: #a1a1aa;
+  /* zinc-400 */
+  --border: rgba(255, 255, 255, 0.08);
+  --nav-bg: rgba(9, 9, 11, 0.85);
+  --input-bg: rgba(0, 0, 0, 0.5);
+}
+
+/* ── Light mode overrides ────────────────────────────── */
+:root[data-theme="light"] {
+  --bg-page: #f4f4f5;
+  /* zinc-100 */
+  --bg-card: #ffffff;
+  --bg-card-2: #e4e4e7;
+  /* zinc-200 */
+  --text-main: #09090b;
+  /* zinc-950 */
+  --text-muted: #52525b;
+  /* zinc-600 */
+  --border: rgba(0, 0, 0, 0.10);
+  --nav-bg: rgba(244, 244, 245, 0.90);
+  --input-bg: rgba(255, 255, 255, 0.8);
+}
+
+* {
+  box-sizing: border-box;
+  transition: background-color 0.25s ease, color 0.15s ease, border-color 0.2s ease;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", sans-serif;
+  background: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* ── Theme-aware utility classes ─────────────────────── */
+.theme-bg {
+  background: var(--bg-page);
+}
+
+.theme-card {
+  background: var(--bg-card);
+}
+
+.theme-card-2 {
+  background: var(--bg-card-2);
+}
+
+.theme-text {
+  color: var(--text-main);
+}
+
+.theme-muted {
+  color: var(--text-muted);
+}
+
+.theme-border {
+  border-color: var(--border);
+}
+
+.theme-input-bg {
+  background: var(--input-bg);
+}
+
+.theme-nav-bg {
+  background: var(--nav-bg);
+}
+
+/* Light mode explicit overrides for Tailwind bg-black / bg-zinc-* classes */
+:root[data-theme="light"] .bg-black,
+:root[data-theme="light"] .bg-zinc-950,
+:root[data-theme="light"] .bg-zinc-900\/60,
+:root[data-theme="light"] main.bg-black {
+  background-color: var(--bg-page) !important;
+}
+
+:root[data-theme="light"] .bg-zinc-900,
+:root[data-theme="light"] .bg-zinc-900\/60,
+:root[data-theme="light"] .bg-zinc-900\/40 {
+  background-color: var(--bg-card) !important;
+}
+
+:root[data-theme="light"] .bg-white\/5,
+:root[data-theme="light"] .bg-white\/\[0\.04\],
+:root[data-theme="light"] .bg-black\/30,
+:root[data-theme="light"] .bg-black\/50 {
+  background-color: var(--bg-card-2) !important;
+}
+
+:root[data-theme="light"] .text-white {
+  color: var(--text-main) !important;
+}
+
+:root[data-theme="light"] .text-white\/80,
+:root[data-theme="light"] .text-white\/70,
+:root[data-theme="light"] .text-white\/50 {
+  color: var(--text-muted) !important;
+}
+
+:root[data-theme="light"] .text-zinc-400,
+:root[data-theme="light"] .text-zinc-500 {
+  color: var(--text-muted) !important;
+}
+
+:root[data-theme="light"] .border-white\/10,
+:root[data-theme="light"] .border-white\/5,
+:root[data-theme="light"] .border-white\/20 {
+  border-color: var(--border) !important;
+}
+
+/* Navbar */
+:root[data-theme="light"] header.sticky {
+  background: var(--nav-bg) !important;
+  border-color: var(--border) !important;
+}
+
+:root[data-theme="light"] header .text-white {
+  color: var(--text-main) !important;
+}
+
+/* Inputs */
+:root[data-theme="light"] input,
+:root[data-theme="light"] textarea,
+:root[data-theme="light"] select {
+  background: var(--input-bg) !important;
+  color: var(--text-main) !important;
+  border-color: var(--border) !important;
+}
+
+input,
+button,
+textarea,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.focus-ring {
+  @apply focus:outline-none focus-visible:ring-2 focus-visible:ring-brandOrange/70 focus-visible:ring-offset-2 transition-shadow duration-200;
+}
+
+/* ── Gradual theme colour transition during celestial animation ── */
+.theme-animating,
+.theme-animating * {
+  transition:
+    background-color 2s ease,
+    color 2s ease,
+    border-color 1.6s ease,
+    box-shadow 1s ease !important;
+}
+
+/* ── Celestial body travel animations ────────────────────────── */
+
+/* Sun: enters from RIGHT, exits LEFT (day / sunrise) */
+@keyframes sunTravel {
+  0% {
+    transform: translateX(110%);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 0.95;
+  }
+
+  92% {
+    opacity: 0.95;
+  }
+
+  100% {
+    transform: translateX(-110%);
+    opacity: 0;
+  }
+}
+
+/* Moon: enters from LEFT, exits RIGHT (night / moonrise) */
+@keyframes moonTravel {
+  0% {
+    transform: translateX(-110%);
+    opacity: 0;
+  }
+
+  8% {
+    opacity: 0.95;
+  }
+
+  92% {
+    opacity: 0.95;
+  }
+
+  100% {
+    transform: translateX(110%);
+    opacity: 0;
+  }
+}

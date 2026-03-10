@@ -1,0 +1,514 @@
+2026-02-23 13:42:57,795 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:42:57,804 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.user_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 23, 8, 12, 57, 783107, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-02-23 13:44:12,429 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:44:12,434 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.user_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 23, 8, 14, 12, 420385, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-02-23 13:46:59,351 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 13:47:08,786 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:47:08,788 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.user_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 23, 8, 17, 8, 771804, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-02-23 13:47:09,923 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-02-23 13:49:52,786 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 13:49:58,992 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:50:00,701 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 13:50:06,363 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:51:15,718 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-02-23 13:51:25,650 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 13:51:48,464 | INFO | main | Redirect attempt short_code=TEST123 ip=127.0.0.1
+2026-02-23 13:52:17,275 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 13:52:25,997 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 14:31:35,259 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 14:31:41,465 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 14:32:48,927 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 14:32:54,439 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 15:14:52,994 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-23 15:24:03,932 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-23 15:26:10,749 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 02:00:31,733 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 02:00:31,758 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:06:27,079 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:06:32,610 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-02-24 13:09:19,312 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:09:26,182 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:11:20,526 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:11:36,557 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:11:52,504 | INFO | main | Short URL created code=KTW35JU user_id=None
+2026-02-24 13:11:54,246 | INFO | main | Short URL created code=DMD39QP user_id=None
+2026-02-24 13:12:06,148 | INFO | main | Short URL created code=OQV90KF user_id=None
+2026-02-24 13:13:44,337 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:13:44,343 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:14:12,112 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:14:12,113 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:15:05,760 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:15:06,443 | INFO | main | Short URL created code=XNB07CC user_id=None
+2026-02-24 13:15:30,823 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:15:31,241 | INFO | main | Short URL created code=RWF19SN user_id=None
+2026-02-24 13:16:19,688 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:21:45,175 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:23:01,100 | INFO | main | Short URL created code=OSM95DB user_id=None
+2026-02-24 13:26:43,756 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:27:11,519 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:27:57,156 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:29:02,666 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:29:02,666 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:29:09,058 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:29:53,551 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-24 13:30:09,006 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-24 13:30:18,614 | INFO | main | Short URL created code=FIP02GT user_id=None
+2026-02-24 13:30:23,622 | INFO | main | Redirect attempt short_code=FIP02GT ip=127.0.0.1
+2026-02-24 13:30:23,724 | INFO | main | Redirect success short_code=FIP02GT
+2026-02-27 19:51:32,187 | INFO | main | Short URL created code=ABP05MI user_id=None
+2026-02-28 10:13:15,467 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 10:13:15,728 | INFO | main | Short URL created code=IZZ88CN user_id=None
+2026-02-28 10:13:15,968 | INFO | main | Redirect attempt short_code=IZZ88CN ip=127.0.0.1
+2026-02-28 10:13:15,995 | INFO | main | Landing page served short_code=IZZ88CN
+2026-02-28 17:05:48,309 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 17:05:48,331 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 17:06:37,674 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 17:06:37,678 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 17:07:01,856 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 17:11:52,424 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 17:12:47,175 | INFO | main | Short URL created code=demo2323 user_id=None
+2026-02-28 17:22:10,201 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 17:22:53,188 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-02-28 17:24:34,242 | INFO | main | Short URL created code=LOH46GI user_id=None
+2026-02-28 17:25:02,992 | INFO | main | Short URL created code=ZLK31XQ user_id=None
+2026-02-28 17:25:07,535 | INFO | main | Redirect attempt short_code=ZLK31XQ ip=127.0.0.1
+2026-02-28 17:25:07,567 | INFO | main | Redirect success short_code=ZLK31XQ
+2026-02-28 22:30:37,497 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 22:30:47,463 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-02-28 23:05:26,626 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:05:34,451 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:05:34,593 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:05:41,361 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:06:46,072 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:06:52,830 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:07:01,046 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:07:07,700 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:07:16,767 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:07:22,922 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:07:47,967 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:07:54,386 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:08:05,705 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:08:12,425 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:08:12,552 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:08:18,549 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:09:34,294 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:09:41,009 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:24:14,892 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:24:21,357 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:24:23,139 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:24:29,162 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:25:15,612 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:34:04,275 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:34:07,505 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:34:13,829 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:34:13,939 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:34:20,317 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:07,625 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:41:14,225 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:15,350 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:41:21,452 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:28,658 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:41:34,995 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:43,423 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:41:49,760 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:49,904 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:41:56,207 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:41:56,335 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:42:02,441 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:42:09,665 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:42:15,781 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:42:15,923 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:42:22,201 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:42:31,279 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:42:37,482 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:42:41,580 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:42:47,449 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:42:57,557 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:43:30,005 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:43:32,242 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:43:38,659 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:43:38,802 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:43:44,684 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:43:46,018 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:43:52,018 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:43:54,138 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:44:00,315 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:44:00,443 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:44:06,631 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:44:09,192 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:44:16,187 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:44:20,442 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:44:27,981 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:44:28,910 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:44:35,855 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:47:41,693 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:47:48,281 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:47:49,197 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:47:55,680 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:48:44,874 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:48:51,155 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:48:51,282 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:48:57,294 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:49:10,203 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:49:16,727 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:49:47,566 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:49:53,979 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:49:57,301 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:50:03,608 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:50:08,292 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:50:14,740 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:50:14,866 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:50:20,899 | INFO | services.scheduler_service | Expired links scheduler started
+2026-02-28 23:52:00,671 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-02-28 23:52:06,867 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:01:32,158 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:01:39,063 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:01:39,090 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.batch_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 31, 39, 48635, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:01:47,451 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:01:53,486 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:01:53,500 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.batch_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 31, 53, 470273, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:02:54,968 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:03:01,395 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:03:01,417 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.batch_id' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 33, 1, 389842, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:03:51,247 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:13:37,901 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:14:14,386 | WARNING | routers.auth_routes | Failed login attempt for email=kanurag0902@gmail.com
+2026-03-01 00:22:26,503 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:22:33,271 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:22:33,289 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 52, 33, 251388, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:22:46,193 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:22:52,356 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:22:52,398 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 52, 52, 344278, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:22:52,498 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:22:58,548 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:22:58,570 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 52, 58, 529312, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:22:58,675 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:04,823 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:04,848 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 4, 813874, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:23:04,962 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:11,133 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:11,149 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 11, 116041, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:23:11,259 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:17,374 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:17,407 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 17, 361284, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:23:18,432 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:24,628 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:24,658 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 24, 621239, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:23:24,771 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:30,959 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:30,982 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 30, 940965, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:23:40,765 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:23:46,864 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:23:46,885 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 53, 46, 848499, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:24:10,410 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:24:16,509 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:24:16,540 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 54, 16, 497545, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:24:19,534 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:24:25,937 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:24:25,958 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 54, 25, 921314, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:24:26,065 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:24:32,113 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:24:32,131 | ERROR | services.scheduler_service | Expired link cleanup failed: (mysql.connector.errors.ProgrammingError) 1054 (42S22): Unknown column 'short_urls.custom_alias_used' in 'field list'
+[SQL: SELECT short_urls.id AS short_urls_id, short_urls.original_url AS short_urls_original_url, short_urls.short_code AS short_urls_short_code, short_urls.batch_id AS short_urls_batch_id, short_urls.custom_alias_used AS short_urls_custom_alias_used, short_urls.click_count AS short_urls_click_count, short_urls.expires_at AS short_urls_expires_at, short_urls.scheduled_time AS short_urls_scheduled_time, short_urls.password_hash AS short_urls_password_hash, short_urls.created_at AS short_urls_created_at, short_urls.is_active AS short_urls_is_active, short_urls.is_deleted AS short_urls_is_deleted, short_urls.has_landing_page AS short_urls_has_landing_page, short_urls.deleted_at AS short_urls_deleted_at, short_urls.domain_id AS short_urls_domain_id, short_urls.user_id AS short_urls_user_id 
+FROM short_urls 
+WHERE short_urls.expires_at IS NOT NULL AND short_urls.expires_at < %(expires_at_1)s AND short_urls.is_active IS true AND short_urls.is_deleted IS false]
+[parameters: {'expires_at_1': datetime.datetime(2026, 2, 28, 18, 54, 32, 93752, tzinfo=datetime.timezone.utc)}]
+(Background on this error at: https://sqlalche.me/e/20/f405)
+2026-03-01 00:24:45,837 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:24:52,776 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:24:59,655 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:25:06,247 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:25:09,474 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:25:16,756 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:25:16,916 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:25:24,521 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:25:24,564 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 00:25:24,680 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:25:24,681 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 00:25:31,219 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 00:25:31,250 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 00:29:45,470 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 00:29:45,472 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 12:46:55,202 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 12:46:55,258 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 12:46:57,806 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-03-01 12:47:12,775 | WARNING | routers.auth_routes | Failed login attempt for email=kanurag0902@gmail.com
+2026-03-01 12:50:27,301 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 12:50:27,303 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 12:50:55,298 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 12:50:55,331 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 12:56:04,248 | INFO | routers.auth_routes | User registered id=1
+2026-03-01 12:57:26,803 | INFO | routers.auth_routes | User registered id=2
+2026-03-01 12:57:35,675 | INFO | routers.auth_routes | User login success id=2
+2026-03-01 13:53:40,733 | INFO | routers.auth_routes | User login success id=2
+2026-03-01 14:46:56,855 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 14:46:56,861 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 14:47:05,135 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 14:47:05,155 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 14:48:03,571 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 14:48:03,572 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 14:48:10,063 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 14:48:10,085 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 14:49:09,653 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 14:49:09,655 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 14:49:16,297 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 14:49:16,331 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 14:51:40,289 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 14:51:40,290 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 14:51:46,942 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 14:51:46,960 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 16:14:54,694 | WARNING | routers.auth_routes | Failed login attempt for email=admin@example.com
+2026-03-01 16:15:23,856 | INFO | routers.auth_routes | User registered id=3
+2026-03-01 16:15:42,812 | INFO | routers.auth_routes | User login success id=3
+2026-03-01 16:17:55,963 | INFO | main | Short URL created code=BOA38TU user_id=3
+2026-03-01 16:18:13,970 | INFO | main | Redirect attempt short_code=BOA38TU ip=127.0.0.1
+2026-03-01 16:18:14,748 | INFO | main | Redirect success short_code=BOA38TU
+2026-03-01 16:19:06,480 | INFO | routers.auth_routes | User login success id=3
+2026-03-01 16:19:20,655 | INFO | main | Link toggled code=BOA38TU active=False by_user=3
+2026-03-01 16:20:53,644 | INFO | main | Redirect attempt short_code=BOA38TU ip=127.0.0.1
+2026-03-01 16:20:53,786 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-03-01 16:21:18,416 | INFO | main | Redirect attempt short_code=BOA38TU ip=127.0.0.1
+2026-03-01 16:21:38,400 | INFO | main | Link toggled code=BOA38TU active=True by_user=3
+2026-03-01 16:22:26,557 | INFO | main | Short URL created code=BGA97ZJ user_id=3
+2026-03-01 16:33:32,934 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 16:33:32,943 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-01 16:57:39,286 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-01 16:57:39,320 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-01 16:59:43,650 | INFO | routers.auth_routes | User login success id=2
+2026-03-01 17:00:03,578 | WARNING | routers.auth_routes | Failed login attempt for email=kanurag0902@gmail.com
+2026-03-01 17:00:10,675 | INFO | routers.auth_routes | User login success id=2
+2026-03-01 17:06:29,873 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-01 17:06:29,875 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:22:30,766 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:22:30,796 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:22:30,807 | INFO | services.subscription_service | Usage reset scheduler updated counters for 3 users
+2026-03-02 10:22:30,907 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:22:30,908 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:22:51,043 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:22:51,089 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:22:51,837 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-03-02 10:23:27,275 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:23:27,275 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:23:37,777 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:23:37,805 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:23:38,135 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:23:38,136 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:23:48,398 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:23:48,438 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:23:50,726 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:23:50,726 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:24:01,005 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:24:01,033 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:24:01,147 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:24:01,147 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:24:11,264 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:24:11,285 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:24:16,426 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:24:16,427 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:24:26,713 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:24:26,739 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:25:02,347 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:25:02,348 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:25:12,694 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:25:12,721 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:25:24,792 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:25:24,792 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:25:34,996 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:25:35,013 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:28:50,516 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:28:50,516 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:29:00,994 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:29:01,025 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:29:20,139 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:29:20,139 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:29:30,715 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:29:30,741 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:29:30,856 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:29:30,857 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:29:41,132 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:29:41,156 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:31:02,811 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:31:02,811 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:31:13,078 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:31:13,097 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:31:21,260 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:31:21,260 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:31:32,995 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:31:33,061 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:36:42,149 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:36:42,150 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:36:52,469 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:36:52,488 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:36:52,592 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:36:52,593 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:37:02,821 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:37:02,836 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:37:09,162 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:37:09,162 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:37:19,366 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:37:19,392 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:48:15,382 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:48:15,383 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:48:25,788 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:48:25,817 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:48:25,927 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:48:25,928 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:48:36,171 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:48:36,197 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:57:33,504 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:57:33,504 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:57:43,810 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:57:43,832 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:58:15,758 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:58:15,758 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:58:25,857 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:58:25,885 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:58:27,415 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:58:27,416 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:58:37,422 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:58:37,441 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:58:37,547 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:58:37,548 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:58:47,587 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:58:47,615 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:58:53,821 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:58:53,821 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:59:04,044 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:59:04,072 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 10:59:13,902 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 10:59:13,902 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 10:59:24,248 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 10:59:24,265 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 11:27:57,987 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 11:27:57,988 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 11:28:09,164 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 11:28:09,178 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 11:28:16,258 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 11:28:16,258 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 11:28:26,980 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 11:28:27,015 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 11:38:18,167 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 11:38:18,168 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 11:38:28,435 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 11:38:28,451 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 11:38:28,559 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 11:38:28,559 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 13:06:04,520 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 13:06:04,545 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 13:06:04,552 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 13:06:04,553 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 13:06:25,694 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 13:06:25,713 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 13:11:17,721 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 13:11:17,746 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 13:11:55,852 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 13:11:55,853 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 13:12:05,890 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 13:12:05,909 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 13:13:37,593 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 13:13:37,629 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 13:22:20,911 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 13:22:20,912 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 14:29:51,841 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 14:29:51,861 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 14:29:54,284 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-03-02 14:30:23,661 | INFO | main | Short URL created code=PXX54QK user_id=2
+2026-03-02 14:30:36,882 | INFO | main | Redirect attempt short_code=PXX54QK ip=127.0.0.1
+2026-03-02 14:30:36,967 | INFO | main | Redirect success short_code=PXX54QK
+2026-03-02 17:10:16,626 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 17:10:16,626 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 20:34:58,423 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 20:34:58,470 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 20:34:59,134 | INFO | main | Redirect attempt short_code=favicon.ico ip=127.0.0.1
+2026-03-02 22:54:20,756 | INFO | routers.auth_routes | User login success id=2
+2026-03-02 22:57:05,605 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 22:57:05,605 | INFO | services.subscription_service | Usage reset scheduler stopped
+2026-03-02 23:06:06,143 | INFO | services.scheduler_service | Expired links scheduler started
+2026-03-02 23:06:06,181 | INFO | services.subscription_service | Usage reset scheduler started
+2026-03-02 23:10:02,729 | INFO | services.scheduler_service | Expired links scheduler stopped
+2026-03-02 23:10:02,729 | INFO | services.subscription_service | Usage reset scheduler stopped
